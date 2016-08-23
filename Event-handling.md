@@ -1,28 +1,16 @@
-Instances of `TagTrain` are event emitters. They support the following events:
+Instances of `TagTrain` are event emitters.
 
 # Supported events
 
-*TODO: Describe the arguments that handlers for these events are called with.*
+* `add-tag`: Triggered when a tag is successfully added by any means, e.g. [[addTag|Instance methods#addtag]]. **Argument:** the string value of the added tag.
 
-## add-tag
+* `reject-tag`: Triggered when an attempt to add a tag failed, either by the user or by through the API. See [[addTag|Instance methods#addtag]]. **Argument:** the string value of the rejected tag.
 
-Triggered when a tag is successfully added by any means, e.g. [[addTag|Instance methods#addtag]].
+* `remove-tag`: Triggered when a tag is removed by the user. **Argument:** the string value of the removed tag.
 
-## reject-tag
+* `remove-all`: Triggered when all of the tags have been removed at once, via the [[removeAll|Instance methods#removeall]] instance method. **Argument:** an array of the string values of the removed tags.
 
-Triggered when an attempt to add a tag failed, either by the user or by through the API. See [[addTag|Instance methods#addtag]].
-
-## remove-tag
-
-Triggered when a tag is removed by the user.
-
-## remove-all
-
-Triggered when all of the tags have been removed at once, via the [[removeAll|Instance methods#removeall]] instance method.
-
-## change
-
-Triggered when the tags array changes.
+* `change`: Triggered when the tags array changes. To get an array of the new tags, call [[getTags|Instance methods#gettags]].
 
 # Instance methods
 
