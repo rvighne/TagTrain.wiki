@@ -30,6 +30,7 @@ Returns a new `TagTrain` object with the given options. Here are the valid optio
 ## Properties
 
 * `el`: The DOM element representing the TagTrain. It should be added to the page to allow user interaction.
+* `opts`: The actual options that are being used. May be modified directly.
 
 ## Generated HTML structure
 
