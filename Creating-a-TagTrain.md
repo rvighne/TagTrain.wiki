@@ -3,6 +3,8 @@
 
 Returns a new `TagTrain` object with the given options. Here are the valid options and their default values:
 
+## Options
+
 ```javascript
 {
     // keyCodes that, when pressed, will trigger the currently inputted text to be turned into a tag
